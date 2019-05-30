@@ -1,6 +1,7 @@
 # Feature Demos
 
 [Interactive creation of convex meshes](https://youtu.be/Eyy-BVIfTFk)
+[Debugging results of 3D segmentation algorithms](https://youtu.be/shhNWdhhHZU)
 
 # Science Demos
 
