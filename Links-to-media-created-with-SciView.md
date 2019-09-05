@@ -2,6 +2,7 @@
 
 - [Interactive creation of convex meshes](https://youtu.be/Eyy-BVIfTFk)  
 - [Debugging results of 3D segmentation algorithms](https://youtu.be/shhNWdhhHZU)
+- [SciView + BigWarp image registration](https://forum.image.sc/t/sciview-bigwarp-example-script/29251/2)  
 
 # Science Demos
 
